@@ -1,0 +1,89 @@
+@theme {
+  /* ── Font Family ─────────────────────────────────────── */
+  --font-sans:  'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-brand: 'OneShinhan', sans-serif;
+
+  /* ── Color: Primary (Figma: 01 Primary) ─────────────── */
+  --color-primary-100: #EFF5FF;
+  --color-primary-200: #E5EEFF;
+  --color-primary-300: #CDE0FF;
+  --color-primary-700: #2670FF;
+  --color-primary-800: #005DF9;
+  --color-primary:       #005DF9;   /* = primary-800 */
+  --color-primary-hover: #2670FF;   /* = primary-700 */
+
+  /* ── Color: Greyscale (Figma: 02 Greyscale) ──────────── */
+  --color-grey-100: #F3F6FB;
+  --color-grey-200: #E7EDF6;
+  --color-grey-300: #DCE2ED;
+  --color-grey-400: #C7CEDC;
+  --color-grey-500: #8B95A9;
+  --color-grey-600: #576072;
+  --color-grey-700: #373E4D;
+  --color-grey-800: #242A34;
+  --color-grey-900: #121315;
+
+  /* ── Color: Surface (semantic) ───────────────────────── */
+  --color-surface:         #FFFFFF;
+  --color-surface-raised:  #F3F6FB;   /* grey-100 */
+  --color-surface-overlay: #E7EDF6;   /* grey-200 */
+  --color-border:          #DCE2ED;   /* grey-300 */
+  --color-border-strong:   #C7CEDC;   /* grey-400 */
+
+  /* ── Color: Content (semantic) ───────────────────────── */
+  --color-content:          #121315;  /* grey-900 */
+  --color-content-subtle:   #576072;  /* grey-600 */
+  --color-content-disabled: #8B95A9;  /* grey-500 */
+  --color-content-inverse:  #FFFFFF;
+
+  /* ── Color: Feedback (Figma: 03 Semantic / 04 Semantic) ─ */
+  --color-error:   #D61111;   /* 04 Semantic/Red  */
+  --color-warning: #FEDA4A;   /* 03 Semantic/Yellow */
+  --color-navy:    #2D4776;   /* 03 Secondary/Navy */
+
+  /* ── Color: Base ─────────────────────────────────────── */
+  --color-black: #000000;
+  --color-white: #FFFFFF;
+
+  /* ── Typography: Font Size (Figma 변수 기준, rem 환산) ── */
+  --text-headline-1: 1.75rem;    /* 28px · Pretendard Bold/SemiBold · lh40 */
+  --text-title-1:    1.375rem;   /* 22px · Pretendard Bold           · lh32 */
+  --text-title-2:    1.25rem;    /* 20px · Pretendard SemiBold       · lh28 */
+  --text-title-3:    1.125rem;   /* 18px · Pretendard SemiBold       · lh26 */
+  --text-title-4:    1rem;       /* 16px · Pretendard SemiBold       · lh24 */
+  --text-body-1:     1rem;       /* 16px · Pretendard Regular/SB     · lh24 */
+  --text-body-2:     0.875rem;   /* 14px · Pretendard Regular/SB     · lh20 */
+  --text-caption-1:  0.8125rem;  /* 13px · Pretendard Regular        · lh20 */
+  --text-caption-2:  0.75rem;    /* 12px · Pretendard Regular        · lh20 */
+  --text-appbar:     1rem;       /* 16px · OneShinhan Medium         · lh24 */
+  --text-t6:         0.875rem;   /* 14px · OneShinhan Light          · lh24 */
+
+  /* ── Typography: Line Height ────────────────────────── */
+  --leading-headline: 2.5rem;    /* 40px */
+  --leading-title-1:  2rem;      /* 32px */
+  --leading-title-2:  1.75rem;   /* 28px */
+  --leading-title-3:  1.625rem;  /* 26px */
+  --leading-body:     1.5rem;    /* 24px */
+  --leading-caption:  1.25rem;   /* 20px */
+
+  /* ── Typography: Letter Spacing ─────────────────────── */
+  --tracking-korean: -0.03125rem;   /* -0.5px · Figma 전체 텍스트 공통 */
+
+  /* ── Shadow (Figma: shaeow_2) ────────────────────────── */
+  --shadow-base: 0 2px 6px #1625421A;
+
+  /* ── Border Radius ───────────────────────────────────── */
+  --radius-sm:   0.25rem;
+  --radius-md:   0.5rem;
+  --radius-lg:   0.75rem;
+  --radius-xl:   1rem;
+  --radius-2xl:  1.5rem;
+  --radius-full: 9999px;
+
+  /* ── Breakpoint ──────────────────────────────────────── */
+  --breakpoint-sm:  640px;
+  --breakpoint-md:  768px;
+  --breakpoint-lg:  1024px;
+  --breakpoint-xl:  1280px;
+  --breakpoint-2xl: 1536px;
+}
